@@ -1,0 +1,61 @@
+{
+  "content_type": "how-to",
+  "description": "Task page: steps a reader follows to get a result.",
+  "fields": [
+    "title",
+    "meta_description",
+    "slug",
+    "url",
+    "content_type",
+    "target_keyword",
+    "secondary_keywords",
+    "search_intent",
+    "jtbd",
+    "cluster",
+    "author",
+    "reviewer",
+    "published",
+    "last_updated",
+    "cover_image",
+    "cover_alt",
+    "prerequisites",
+    "time_required",
+    "steps",
+    "body",
+    "troubleshooting",
+    "faq",
+    "sources"
+  ],
+  "body_blocks": [
+    "h1",
+    "short_answer",
+    "key_takeaways",
+    "prerequisites",
+    "numbered_steps",
+    "visual_min_1",
+    "troubleshooting",
+    "faq",
+    "sources"
+  ],
+  "schema_org": [
+    "Article",
+    "BreadcrumbList"
+  ],
+  "visuals": {
+    "cover": true,
+    "min_in_content": 1,
+    "suggested": [
+      "flowchart"
+    ]
+  },
+  "_doc_brand_perspective": "2026-11-16 (brand perspective, R6): pages planned from this date (research.json carries angle/product_job/entry) must fill fields_for_new_content: client_section = the H2 of the core section where the product does the reader's job (not the last section), cta. Older pages are not checked.",
+  "recommended_blocks": [
+    "short_answer names the category",
+    "client_section: the step(s) where the product does the job, named '## How <product> ...'",
+    "cta"
+  ],
+  "fields_for_new_content": [
+    "client_section",
+    "cta"
+  ]
+}

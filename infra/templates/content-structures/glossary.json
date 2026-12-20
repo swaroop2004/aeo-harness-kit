@@ -1,0 +1,61 @@
+{
+  "content_type": "glossary",
+  "description": "Definition page for one term. Opens '<Term> is ...'.",
+  "fields": [
+    "title",
+    "meta_description",
+    "slug",
+    "url",
+    "content_type",
+    "target_keyword",
+    "secondary_keywords",
+    "search_intent",
+    "jtbd",
+    "cluster",
+    "author",
+    "reviewer",
+    "published",
+    "last_updated",
+    "cover_image",
+    "cover_alt",
+    "term",
+    "definition",
+    "body",
+    "examples",
+    "related_terms",
+    "faq",
+    "sources"
+  ],
+  "body_blocks": [
+    "key_takeaways",
+    "h1",
+    "definition_box",
+    "how_it_works",
+    "example",
+    "related_terms",
+    "faq",
+    "sources"
+  ],
+  "schema_org": [
+    "DefinedTerm",
+    "Article",
+    "BreadcrumbList"
+  ],
+  "visuals": {
+    "cover": true,
+    "min_in_content": 1,
+    "suggested": [
+      "flowchart"
+    ]
+  },
+  "_doc_brand_perspective": "2026-11-16 (brand perspective, R6): pages planned from this date (research.json carries angle/product_job/entry) must fill fields_for_new_content: client_section = the H2 of the core section where the product does the reader's job (not the last section), cta. Older pages are not checked.",
+  "recommended_blocks": [
+    "definition first",
+    "client_section: '## How <product> ...' showing the term in practice in the product",
+    "cta"
+  ],
+  "fields_for_new_content": [
+    "client_section",
+    "cta"
+  ]
+}

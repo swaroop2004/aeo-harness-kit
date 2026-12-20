@@ -1,0 +1,6 @@
+{"title": "Smoke test report", "period": {"from": "2026-10-19", "to": "2026-10-25"}, "compare": {"from": "2026-10-12", "to": "2026-10-18"},
+ "gsc": {"totals": {"clicks": 120, "impressions": 5400, "ctr": 0.0222, "position": 18.4}, "prev": {"clicks": 100, "impressions": 5000, "ctr": 0.02, "position": 19.1},
+   "daily": [{"date": "2026-10-19", "clicks": 15}, {"date": "2026-10-20", "clicks": 18}, {"date": "2026-10-21", "clicks": 17}, {"date": "2026-10-22", "clicks": 20}, {"date": "2026-10-23", "clicks": 19}, {"date": "2026-10-24", "clicks": 14}, {"date": "2026-10-25", "clicks": 17}],
+   "top_queries": [{"query": "example query", "clicks": 30, "impressions": 900, "position": 6.2, "delta_clicks": 8}]},
+ "content": {"published": [{"title": "Example guide", "type": "guide", "date": "2026-10-21"}], "drafted": 2, "in_review": 1},
+ "highlights": ["Smoke test only: this PDF proves the report renderer works."], "next_steps": ["Delete .harness/smoke when done."]}

@@ -1,0 +1,69 @@
+{
+  "content_type": "report",
+  "description": "Original research: our own data analysis. Numbers come from datasets on disk or the client's confirmed data, never from memory.",
+  "fields": [
+    "title",
+    "meta_description",
+    "slug",
+    "url",
+    "content_type",
+    "target_keyword",
+    "secondary_keywords",
+    "search_intent",
+    "jtbd",
+    "cluster",
+    "author",
+    "reviewer",
+    "published",
+    "last_updated",
+    "cover_image",
+    "cover_alt",
+    "key_findings",
+    "methodology",
+    "dataset",
+    "sample_size",
+    "period",
+    "charts",
+    "body",
+    "faq",
+    "sources",
+    "download"
+  ],
+  "body_blocks": [
+    "h1",
+    "short_answer",
+    "key_takeaways",
+    "key_findings_numbers",
+    "methodology",
+    "findings_sections_with_charts",
+    "implications",
+    "faq",
+    "sources"
+  ],
+  "schema_org": [
+    "Article",
+    "Dataset",
+    "BreadcrumbList"
+  ],
+  "visuals": {
+    "cover": true,
+    "min_in_content": 3,
+    "suggested": [
+      "bars"
+    ]
+  },
+  "rules": [
+    "Every finding is computed by a script from files in input/ or output/<draft>/data/; keep the script and data with the draft.",
+    "Methodology states source, sample, period and limits of the research itself."
+  ],
+  "_doc_brand_perspective": "2026-11-16 (brand perspective, R6): pages planned from this date (research.json carries angle/product_job/entry) must fill fields_for_new_content: client_section = the H2 of the core section where the product does the reader's job (not the last section), cta. Older pages are not checked.",
+  "recommended_blocks": [
+    "findings first (no brand in the first 150 words required)",
+    "client_section: '## What this means for <reader>' as a core section that names the product and the angle",
+    "cta"
+  ],
+  "fields_for_new_content": [
+    "client_section",
+    "cta"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "_doc": "House content rules read by content_lint.py. A client's knowledge/rules.json overrides any key (dicts merge one level deep). blocking_checks: AEO structure checks that fail the page even when style_policy is advisory (style checks such as dashes and rhythm stay advisory unless the client sets them). key_takeaways: every page opens with a \"## Key takeaways\" bullet summary (count range), placed before the first question H2; it is excluded from the length band because it repeats the body. 2026-11-11: takeaways are key pointers only (no figures, links or attributions); no Key numbers list; no image of a table that is already embedded as text.",
+  "ban_dashes": true,
+  "spelling": "US",
+  "ban_exclamation": true,
+  "ban_hedges": true,
+  "ban_ai_mentions": true,
+  "title_chars": [
+    45,
+    62
+  ],
+  "meta_chars": [
+    120,
+    158
+  ],
+  "answer_box_words": [
+    40,
+    70
+  ],
+  "faq_questions": [
+    4,
+    8
+  ],
+  "min_sources": 3,
+  "min_internal_links": 3,
+  "min_content_h2": 4,
+  "require_source_for_figures": true,
+  "bracket_citations_allowed": false,
+  "length_bands": {
+    "blog": [
+      1200,
+      2200
+    ],
+    "guide": [
+      1500,
+      2800
+    ],
+    "comparison": [
+      1200,
+      2500
+    ],
+    "report": [
+      1500,
+      3500
+    ],
+    "glossary": [
+      600,
+      1200
+    ],
+    "how-to": [
+      800,
+      1800
+    ],
+    "case-study": [
+      800,
+      1500
+    ],
+    "landing": [
+      500,
+      1500
+    ]
+  },
+  "required_frontmatter": [
+    "title",
+    "meta_description",
+    "slug",
+    "url",
+    "content_type",
+    "target_keyword",
+    "search_intent",
+    "author",
+    "published",
+    "last_updated"
+  ],
+  "internal_domains": [],
+  "url_pattern": "",
+  "blocked_names": [],
+  "forbidden_patterns": [],
+  "client_placeholder_regex": "",
+  "hedges": [
+    "not sure",
+    "n/a",
+    "unknown at this time",
+    "data not available",
+    "no data",
+    "unclear",
+    "to be confirmed",
+    "reportedly",
+    "it is believed",
+    "some say",
+    "allegedly",
+    "tbd",
+    "tbc"
+  ],
+  "ban_process_phrases": true,
+  "process_phrases": [
+    "we found",
+    "we could find",
+    "we could not",
+    "we couldn't",
+    "we were unable",
+    "we did not find",
+    "we didn't find",
+    "we checked",
+    "we searched",
+    "we could link",
+    "at the time of writing",
+    "at the time of reading",
+    "as of writing",
+    "only published",
+    "one published",
+    "best-documented",
+    "no public data",
+    "not publicly available",
+    "not published",
+    "not disclosed",
+    "our homepage says",
+    "our home page says",
+    "our homepage states",
+    "homepage's words",
+    "as our homepage",
+    "as our docs",
+    "as our developer docs",
+    "our developer docs say",
+    "our developer docs state",
+    "our developer docs list",
+    "our developer docs offer",
+    "our terms say",
+    "our terms state",
+    "our terms describe",
+    "our terms leave",
+    "our terms give",
+    "our brand deck",
+    "our deck says",
+    "page gives",
+    "page says"
+  ],
+  "style_policy": "advisory",
+  "blocking_checks": [
+    "title_chars",
+    "meta_chars",
+    "answer_box_words",
+    "faq_questions",
+    "length_bands",
+    "question_h2_share",
+    "section_lead_words",
+    "key_takeaways",
+    "ban_key_numbers_list",
+    "ban_table_images_with_text_table"
+  ],
+  "question_h2_share": 0.75,
+  "section_lead_words": 60,
+  "section_max_words": 450,
+  "key_takeaways": [
+    4,
+    7
+  ],
+  "key_takeaway_max_words": 35,
+  "ban_key_numbers_list": true,
+  "ban_table_images_with_text_table": true,
+  "key_takeaways_pointers_only": true,
+  "client_placement": {
+    "_doc": "2026-11-16 (brand perspective, R3): WHERE the client sits in the page. content_lint WARNS, never fails. Reads config brand.aliases + product.name + product.category_terms. Both are required: a category term in the short answer or first category_within_words words AND the brand/product first named within brand_first_within_pct of body words, a core H2 naming the product or category, and a section whose H2 matches job_section_heading showing the product doing the reader's job. Thresholds are house rules, not research figures; null skips a check. by_type overrides per content type (a client's rules.json may replace this whole block). R3b (2026-11-16): the brand position and the job section's body are measured on BODY PROSE (headings, byline, image alt text, captions and Key takeaways excluded; table cells kept); the job section (an H2 matching job_section_heading, or one naming the product/category when job_section_accepts_named_h2) must show the product (brand, product name, or the client's own voice listed in self_reference_terms, e.g. 'we' / 'our app') within the first job_section_lead_words words of its body prose (the house section-lead length) and sit within the first job_section_within_question_h2 question H2s, or for reports start within the first job_section_within_h2_pct % of content H2s and never be the closing content H2 (findings come first in a report, so the first-3 rule would be wrong, but a 'what this means' section tacked on last is the defect this exists for). No mention count.",
+    "enabled": true,
+    "category_within_words": 150,
+    "brand_first_within_pct": 25,
+    "require_core_h2": true,
+    "require_job_section": true,
+    "job_section_heading": "^how\\b",
+    "job_section_within_question_h2": 3,
+    "job_section_accepts_named_h2": true,
+    "job_section_lead_words": 60,
+    "self_reference_terms": [],
+    "by_type": {
+      "report": {
+        "category_within_words": null,
+        "brand_first_within_pct": null,
+        "job_section_heading": "what (this|it) means|implications",
+        "job_section_within_question_h2": null,
+        "job_section_within_h2_pct": 70,
+        "job_section_accepts_named_h2": false
+      },
+      "landing": {
+        "require_job_section": false
+      },
+      "case-study": {
+        "require_job_section": false
+      }
+    }
+  }
+}

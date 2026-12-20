@@ -1,0 +1,67 @@
+{
+  "content_type": "comparison",
+  "description": "X vs Y (or options for a job). Must state plainly where each option wins.",
+  "fields": [
+    "title",
+    "meta_description",
+    "slug",
+    "url",
+    "content_type",
+    "target_keyword",
+    "secondary_keywords",
+    "search_intent",
+    "jtbd",
+    "cluster",
+    "author",
+    "reviewer",
+    "published",
+    "last_updated",
+    "cover_image",
+    "cover_alt",
+    "options",
+    "criteria",
+    "comparison_table",
+    "verdict",
+    "who_should_choose_each",
+    "body",
+    "faq",
+    "sources",
+    "cta"
+  ],
+  "body_blocks": [
+    "key_takeaways",
+    "h1",
+    "short_answer_verdict",
+    "comparison_table",
+    "criteria_sections",
+    "where_each_option_wins",
+    "who_should_choose",
+    "visual_min_1",
+    "faq",
+    "cta",
+    "sources"
+  ],
+  "schema_org": [
+    "Article",
+    "BreadcrumbList"
+  ],
+  "visuals": {
+    "cover": true,
+    "min_in_content": 1,
+    "suggested": [
+      "flowchart"
+    ]
+  },
+  "_doc_brand_perspective": "2026-11-16 (brand perspective, R6): pages planned from this date (research.json carries angle/product_job/entry) must fill fields_for_new_content: client_section = the H2 of the core section where the product does the reader's job (not the last section), cta. Older pages are not checked.",
+  "recommended_blocks": [
+    "short_answer names the category and the client's angle",
+    "client_section: '## How <product> does <job>' among the first three sections",
+    "one honest 'when <competitor> is the better choice' section",
+    "comparison_table",
+    "cta"
+  ],
+  "fields_for_new_content": [
+    "client_section",
+    "cta"
+  ]
+}

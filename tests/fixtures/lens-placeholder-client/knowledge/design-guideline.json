@@ -1,0 +1,13 @@
+{
+  "source": "https://acme-forms.example",
+  "colors": {
+    "primary": "#2F5BEA",
+    "ink": "#1F2328",
+    "background": "#FFFFFF",
+    "accent": "#16A34A"
+  },
+  "fonts": {
+    "heading": "Inter",
+    "body": "Inter"
+  }
+}

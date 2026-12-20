@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "semrush": {
+      "type": "http",
+      "url": "https://mcp.semrush.com/v2/mcp"
+    },
+    "gsc": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "mcp-server-gsc@0.3.0"],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "${GOOGLE_APPLICATION_CREDENTIALS:-}"
+      }
+    },
+    "ga4": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["analytics-mcp@0.8.0"],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "${GOOGLE_APPLICATION_CREDENTIALS:-}",
+        "GOOGLE_CLOUD_PROJECT": "${GOOGLE_CLOUD_PROJECT:-}"
+      }
+    },
+    "clarity": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@microsoft/clarity-mcp-server@3.0.0"]
+    }
+  }
+}

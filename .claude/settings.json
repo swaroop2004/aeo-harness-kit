@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python infra/scripts/*)",
+      "Bash(python -I infra/scripts/*)",
+      "Bash(node infra/scripts/*)",
+      "Bash(git status*)",
+      "Bash(git fetch*)",
+      "Bash(git log*)",
+      "Bash(git diff*)",
+      "Bash(git rev-parse*)",
+      "Bash(git rev-list*)",
+      "WebSearch",
+      "WebFetch",
+      "Read",
+      "Glob",
+      "Grep",
+      "Write(clients/**)",
+      "Edit(clients/**)",
+      "Write(.harness/**)",
+      "mcp__semrush",
+      "mcp__gsc",
+      "mcp__ga4",
+      "Bash(cd *)",
+      "Bash(mkdir *)",
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(wc *)",
+      "TodoWrite",
+      "ToolSearch",
+      "Skill"
+    ],
+    "deny": [
+      "Bash(git push --force*)",
+      "Bash(rm -rf clients*)",
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ]
+  },
+  "enableAllProjectMcpServers": false
+}

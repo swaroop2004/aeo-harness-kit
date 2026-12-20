@@ -1,0 +1,33 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# secrets and local env
+.env
+.env.*
+!.env.example
+*.credentials.json
+*service-account*.json
+
+# runtime state (runs, approvals, browser logins)
+.harness/
+
+# Imported account exports and unpublished remote revision backups are private.
+clients/*/knowledge/analytics/
+clients/*/output/content/**/publication-rollback*.json
+
+# third-party code fetched by /setup (re-fetched on demand)
+infra/vendor/claude-seo/
+
+# client material that should not leave this machine by default
+clients/*/input/**
+!clients/*/input/.gitkeep
+clients/*/output/content/**/sources/
+clients/*/knowledge/refreshes/**/sources/
+clients/*/output/evals/**/screens/
+
+# Organized working copies retain the originals' private-client status.
+clients/*/knowledge/**/source-material/
+clients/*/knowledge/source-index.json

@@ -1,0 +1,52 @@
+{
+  "content_type": "case-study",
+  "description": "Customer result with the client's confirmed numbers and permission to name.",
+  "fields": [
+    "title",
+    "meta_description",
+    "slug",
+    "url",
+    "content_type",
+    "target_keyword",
+    "secondary_keywords",
+    "search_intent",
+    "jtbd",
+    "cluster",
+    "author",
+    "reviewer",
+    "published",
+    "last_updated",
+    "cover_image",
+    "cover_alt",
+    "customer",
+    "industry",
+    "challenge",
+    "solution",
+    "results",
+    "quote",
+    "body",
+    "sources"
+  ],
+  "body_blocks": [
+    "key_takeaways",
+    "h1",
+    "results_numbers",
+    "challenge",
+    "solution",
+    "results",
+    "quote_verbatim",
+    "cta"
+  ],
+  "schema_org": [
+    "Article",
+    "BreadcrumbList"
+  ],
+  "visuals": {
+    "cover": true,
+    "min_in_content": 1,
+    "suggested": []
+  },
+  "rules": [
+    "Only confirmed numbers and quotes from input/ or the client; never public guesses."
+  ]
+}

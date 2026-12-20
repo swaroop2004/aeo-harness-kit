@@ -1,0 +1,49 @@
+{
+  "content_type": "landing",
+  "description": "Use-case / solution page targeting a commercial query.",
+  "fields": [
+    "title",
+    "meta_description",
+    "slug",
+    "url",
+    "content_type",
+    "target_keyword",
+    "secondary_keywords",
+    "search_intent",
+    "jtbd",
+    "cluster",
+    "author",
+    "reviewer",
+    "published",
+    "last_updated",
+    "cover_image",
+    "cover_alt",
+    "hero_headline",
+    "subhead",
+    "benefits",
+    "how_it_works",
+    "proof",
+    "faq",
+    "cta"
+  ],
+  "body_blocks": [
+    "hero",
+    "short_answer",
+    "benefits",
+    "how_it_works",
+    "proof",
+    "faq",
+    "cta"
+  ],
+  "schema_org": [
+    "WebPage",
+    "BreadcrumbList"
+  ],
+  "visuals": {
+    "cover": true,
+    "min_in_content": 1,
+    "suggested": [
+      "flowchart"
+    ]
+  }
+}

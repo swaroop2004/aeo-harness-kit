@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "client": {
+    "name": "",
+    "slug": "",
+    "website": "",
+    "created": "",
+    "updated": "",
+    "timezone": ""
+  },
+  "brand": {
+    "aliases": [],
+    "domains": [],
+    "voice": {
+      "tone": "",
+      "person": "we / you",
+      "spelling": "US",
+      "do": [],
+      "dont": []
+    },
+    "same_as": [],
+    "authors": {}
+  },
+  "product": {
+    "name": "",
+    "category_terms": [],
+    "lens": "",
+    "does_reader_job": "",
+    "summary": "",
+    "offerings": [],
+    "pricing_model": "",
+    "differentiators": [],
+    "proof_points_confirmed": []
+  },
+  "audience": {
+    "primary": [
+      {
+        "persona": "",
+        "jobs": [],
+        "pains": [],
+        "questions": []
+      }
+    ],
+    "markets": [],
+    "language": "en-US"
+  },
+  "competitors": [
+    {
+      "name": "",
+      "domain": "",
+      "type": "direct | content | both"
+    }
+  ],
+  "objective": {
+    "primary": "",
+    "secondary": [],
+    "kpis": [],
+    "notes": ""
+  },
+  "timeline": {
+    "start": "",
+    "horizon": "",
+    "milestones": []
+  },
+  "cadence": {
+    "new_per_month": 0,
+    "refreshes_per_month": 0
+  },
+  "content_types": [],
+  "content_structures": {},
+  "website": {
+    "cms": "",
+    "sitemaps": [],
+    "sections": [
+      {
+        "name": "",
+        "path": "",
+        "content_type": "",
+        "count": 0,
+        "topics": []
+      }
+    ],
+    "url_patterns": {},
+    "blog_location": "",
+    "pages_location": "",
+    "last_synced": ""
+  },
+  "design": {
+    "file": "design-guideline.json",
+    "summary": ""
+  },
+  "seo": {
+    "semrush_database": "us",
+    "seed_topics": [],
+    "clusters": [],
+    "priority_keywords": []
+  },
+  "audit": {
+    "date": "",
+    "tool": "claude-seo",
+    "score": "",
+    "critical": [],
+    "warnings": [],
+    "opportunities": [],
+    "report": ""
+  },
+  "integrations": {
+    "gsc_property": "",
+    "ga4_property": "",
+    "cms": "",
+    "clarity_project": "",
+    "publish_via": "handoff"
+  }
+}

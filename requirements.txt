@@ -1,0 +1,5 @@
+PyYAML>=6.0.2,<7
+jsonschema>=4.23,<5
+google-auth>=2.35,<3
+requests>=2.32,<3
+tzdata>=2024.2

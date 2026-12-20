@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Publication v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "client",
+    "content_id",
+    "artifact_hash",
+    "status",
+    "adapter"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "client": {
+      "type": "string"
+    },
+    "content_id": {
+      "type": "string"
+    },
+    "artifact_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "status": {
+      "enum": [
+        "staged",
+        "published",
+        "verified",
+        "verification_failed",
+        "verified_partial"
+      ]
+    },
+    "adapter": {
+      "enum": [
+        "export",
+        "sanity"
+      ]
+    }
+  }
+}

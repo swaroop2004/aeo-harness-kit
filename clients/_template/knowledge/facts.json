@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "client": "",
+  "_doc": "Facts of record. status: public (may be published) | confirm (client said it, awaiting confirmation: never published) | internal (never published). patterns: regexes that state the fact in a page; stale: superseded wordings that must never appear. Update here first, then `python infra/scripts/facts.py <slug> impact <id>`.",
+  "facts": []
+}

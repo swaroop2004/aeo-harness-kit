@@ -1,0 +1,68 @@
+{
+  "content_type": "guide",
+  "description": "Comprehensive pillar resource that owns a topic; links down to cluster pages.",
+  "fields": [
+    "title",
+    "meta_description",
+    "slug",
+    "url",
+    "content_type",
+    "target_keyword",
+    "secondary_keywords",
+    "search_intent",
+    "jtbd",
+    "cluster",
+    "author",
+    "reviewer",
+    "published",
+    "last_updated",
+    "cover_image",
+    "cover_alt",
+    "summary",
+    "toc",
+    "body",
+    "stat_callout",
+    "faq",
+    "sources",
+    "related",
+    "cta"
+  ],
+  "body_blocks": [
+    "breadcrumb",
+    "h1",
+    "short_answer",
+    "key_takeaways",
+    "toc",
+    "sections_question_led",
+    "comparison_table",
+    "stat_callout",
+    "visual_min_2",
+    "faq",
+    "related_cards",
+    "cta",
+    "sources"
+  ],
+  "schema_org": [
+    "Article",
+    "BreadcrumbList"
+  ],
+  "visuals": {
+    "cover": true,
+    "min_in_content": 2,
+    "suggested": [
+      "flowchart",
+      "bars"
+    ]
+  },
+  "_doc_brand_perspective": "2026-11-16 (brand perspective, R6): pages planned from this date (research.json carries angle/product_job/entry) must fill fields_for_new_content: client_section = the H2 of the core section where the product does the reader's job (not the last section), cta. Older pages are not checked.",
+  "recommended_blocks": [
+    "short_answer names the category",
+    "client_section: '## How <product> does <job>' as core section 2 or 3 of the question-led sections, not the last",
+    "comparison_table includes the client's approach",
+    "cta"
+  ],
+  "fields_for_new_content": [
+    "client_section",
+    "cta"
+  ]
+}
